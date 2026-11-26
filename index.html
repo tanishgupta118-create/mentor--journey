@@ -24,9 +24,11 @@
       </div>
 
       <div class="topbar-actions">
+        <button type="button" class="tool-btn" id="adminLoginBtn">Admin Login</button>
+        <button type="button" class="tool-btn tool-btn--muted" id="adminLogoutBtn" hidden>Log out</button>
         <div class="save-indicator" id="saveStatus" role="status" aria-live="polite">
           <span class="save-dot" aria-hidden="true"></span>
-          <span class="save-text">Ready — click any text or photo to edit</span>
+          <span class="save-text">Loading shared diary…</span>
         </div>
 
         <button type="button" class="tool-btn" id="saveChangesBtn" title="Save all diary text and confirm saved photos">
@@ -1037,6 +1039,7 @@
     <input type="file" id="photoFileInput" accept="image/*" hidden />
   </div>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="script.js"></script>
 </body>
 </html>
