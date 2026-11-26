@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Other Side of the Journey – My Buddy Mentor Diary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Patrick+Hand&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle paper desk backdrop -->
+  <div class="desk-surface">
+    <!-- Top Journal Utility Bar -->
+    <header class="journal-topbar no-print" aria-label="Journal Controls">
+      <div class="topbar-brand">
+        <span class="brand-tag">Buddy Mentor Diary</span>
+        <span class="brand-sep" aria-hidden="true">•</span>
+        <span class="brand-sub">By Tanish Gupta</span>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="save-indicator" id="saveStatus" role="status" aria-live="polite">
+          <span class="save-dot" aria-hidden="true"></span>
+          <span class="save-text">Ready — click any text or photo to edit</span>
+        </div>
+
+        <button type="button" class="tool-btn" id="toggleEditHintBtn" title="Highlight all editable spaces">
+          Highlight Editable
+        </button>
+        <button type="button" class="tool-btn" id="printJournalBtn" title="Print or Save the complete 6-chapter diary as PDF">
+          Print / Save PDF
+        </button>
+        <button type="button" class="tool-btn tool-btn--muted" id="resetDiaryBtn" title="Reset edits and uploaded photos back to defaults">
+          Reset
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Scrapbook Container -->
+    <main class="diary-wrapper">
+      <!-- Diary Cover / Header Strip -->
+      <section class="diary-cover-header">
+        <div class="washi-tape washi-tape--olive washi-top-left" aria-hidden="true"></div>
+        <div class="washi-tape washi-tape--pink washi-top-right" aria-hidden="true"></div>
+
+        <div class="cover-meta-row">
+          <span
+            class="editable-inline hand-meta"
+            contenteditable="true"
+            data-editable-id="diary-term"
+            data-placeholder="Semester / Year (click to edit)"
+          >Academic Year — Buddy Mentoring Journal</span>
+          <span class="cover-folio">Tanish Gupta · Reflection Log</span>
+        </div>
+
+        <h1 class="diary-main-title">
+          The Other Side of the Journey
+          <span class="diary-subtitle">– My Buddy Mentor Diary</span>
+        </h1>
+
+        <p
+          class="diary-epigraph editable-block"
+          contenteditable="true"
+          data-editable-id="diary-epigraph"
+          data-placeholder="Write a short opening note here..."
+        >A personal diary documenting my experience as a Buddy Mentor — and how guiding another student helped me grow along the way.</p>
+
+        <!-- Reading Progress Ribbon -->
+        <div class="progress-ribbon no-print" aria-label="Reading progress">
+          <div class="progress-labels">
+            <span id="progressChapterLabel">Chapter 01 of 06</span>
+            <span id="progressPercentLabel">Page 1 / 6</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1" id="progressBar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Six Chapter Navigation Tabs (Physical Notebook Index Tabs) -->
+      <nav class="chapter-tabs no-print" aria-label="Journal Chapters">
+        <button type="button" class="chapter-tab is-active" data-chapter="1" aria-controls="chapter-1" aria-selected="true">
+          <span class="tab-num">Ch. 01</span>
+          <span class="tab-title">A New Role</span>
+        </button>
+        <button type="button" class="chapter-tab" data-chapter="2" aria-controls="chapter-2" aria-selected="false">
+          <span class="tab-num">Ch. 02</span>
+          <span class="tab-title">Mentoring Team</span>
+        </button>
+        <button type="button" class="chapter-tab" data-chapter="3" aria-controls="chapter-3" aria-selected="false">
+          <span class="tab-num">Ch. 03</span>
+          <span class="tab-title">Little Moments</span>
+        </button>
+        <button type="button" class="chapter-tab" data-chapter="4" aria-controls="chapter-4" aria-selected="false">
+          <span class="tab-num">Ch. 04</span>
+          <span class="tab-title">What I Learned</span>
+        </button>
+        <button type="button" class="chapter-tab" data-chapter="5" aria-controls="chapter-5" aria-selected="false">
+          <span class="tab-num">Ch. 05</span>
+          <span class="tab-title">How It Changed Me</span>
+        </button>
+        <button type="button" class="chapter-tab" data-chapter="6" aria-controls="chapter-6" aria-selected="false">
+          <span class="tab-num">Ch. 06</span>
+          <span class="tab-title">Beyond Mentoring</span>
+        </button>
+      </nav>
+
+      <!-- Journal Book Body -->
+      <div class="journal-book" id="journalBook">
+        <!-- Subtle notebook margin line -->
+        <div class="binding-edge" aria-hidden="true"></div>
+
+        <!-- =========================================================
+             CHAPTER 01 – A NEW ROLE, A NEW RESPONSIBILITY
+        ========================================================== -->
+        <article class="journal-page is-active" id="chapter-1" data-chapter-page="1" aria-label="Chapter 1: A New Role, A New Responsibility">
+          <header class="page-header">
+            <div class="page-meta-left">
+              <span class="chapter-stamp">Chapter 01</span>
+              <span
+                class="page-date editable-inline"
+                contenteditable="true"
+                data-editable-id="ch1-date"
+                data-placeholder="Date: DD / MM / YYYY"
+              >Entry 01 · Click to add date</span>
+            </div>
+            <span class="page-number">Page 01</span>
+          </header>
+
+          <h2 class="chapter-heading">A New Role, A New Responsibility</h2>
+          <div class="hand-underline" aria-hidden="true">
+            <svg viewBox="0 0 260 14" preserveAspectRatio="none"><path d="M2 9 Q 65 2, 130 8 T 258 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+
+          <div class="scrapbook-grid scrapbook-grid--ch1">
+            <div class="lined-paper-column">
+              <p
+                class="diary-paragraph editable-block drop-cap"
+                contenteditable="true"
+                data-editable-id="ch1-intro-1"
+                data-placeholder="Write my opening journal reflection here..."
+              >When I wrote my earlier P5 journal, almost every page was about me — my own classes, my own deadlines, my own project mistakes, and the small wins I was chasing for myself. Everything started and ended with what I needed to figure out next.</p>
+
+              <p
+                class="diary-paragraph editable-block"
+                contenteditable="true"
+                data-editable-id="ch1-intro-2"
+                data-placeholder="Write about stepping into the Buddy Mentor role..."
+              >Becoming a Buddy Mentor felt like turning to a completely different side of the same notebook. For the first time, my focus was not just on my own learning. Another student was settling into college life, finding their footing, and looking to me for support and honest guidance.</p>
+
+              <div class="torn-note torn-note--cream">
+                <span class="note-label">Personal Note · How It Started</span>
+                <div
+                  class="diary-paragraph editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch1-personal-start"
+                  data-placeholder="Click to write what was going through my mind when I first became a Buddy Mentor, or how the first week with my buddy felt..."
+                ></div>
+              </div>
+            </div>
+
+            <aside class="scrapbook-side-column">
+              <!-- Polaroid 1 -->
+              <figure class="polaroid tilt-right">
+                <div class="washi-tape washi-tape--yellow washi-center-top" aria-hidden="true"></div>
+                <div class="polaroid-photo-slot" data-photo-id="photo-ch1">
+                  <img class="polaroid-img" alt="Chapter 1 memory photograph" hidden />
+                  <div class="photo-placeholder">
+                    <svg class="camera-doodle" viewBox="0 0 64 52" aria-hidden="true">
+                      <rect x="6" y="14" width="52" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                      <path d="M20 14 L24 7 H40 L44 14" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                      <circle cx="32" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                      <circle cx="48" cy="21" r="2" fill="currentColor"/>
+                    </svg>
+                    <span class="placeholder-title">Photo 01 · Day One / Context</span>
+                    <span class="placeholder-sub">Click to upload a photo</span>
+                  </div>
+                  <div class="photo-actions no-print">
+                    <button type="button" class="photo-btn upload-photo-btn">Add / Change Photo</button>
+                    <button type="button" class="photo-btn photo-btn--remove remove-photo-btn" hidden>Remove</button>
+                  </div>
+                </div>
+                <figcaption
+                  class="polaroid-caption editable-inline"
+                  contenteditable="true"
+                  data-editable-id="ch1-caption"
+                  data-placeholder="Write a short handwritten caption for this photo..."
+                >Where this new chapter began.</figcaption>
+              </figure>
+
+              <!-- Sticky Note -->
+              <div class="sticky-note sticky-note--yellow tilt-left-sm">
+                <span class="pin-dot" aria-hidden="true"></span>
+                <p class="sticky-title">Reminder to myself:</p>
+                <div
+                  class="sticky-body editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch1-sticky"
+                  data-placeholder="Add a quick reminder or thought from the start..."
+                >Mentoring isn't about having all the answers. It's about showing up when someone has questions.</div>
+              </div>
+            </aside>
+          </div>
+        </article>
+
+        <!-- =========================================================
+             CHAPTER 02 – MEET MY MENTORING TEAM
+        ========================================================== -->
+        <article class="journal-page" id="chapter-2" data-chapter-page="2" aria-label="Chapter 2: Meet My Mentoring Team">
+          <header class="page-header">
+            <div class="page-meta-left">
+              <span class="chapter-stamp">Chapter 02</span>
+              <span
+                class="page-date editable-inline"
+                contenteditable="true"
+                data-editable-id="ch2-date"
+                data-placeholder="Date: DD / MM / YYYY"
+              >Team Profiles · Click to add date</span>
+            </div>
+            <span class="page-number">Page 02</span>
+          </header>
+
+          <h2 class="chapter-heading">Meet My Mentoring Team</h2>
+          <div class="hand-underline" aria-hidden="true">
+            <svg viewBox="0 0 260 14" preserveAspectRatio="none"><path d="M2 8 Q 70 13, 140 6 T 258 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+
+          <p
+            class="diary-lead editable-block"
+            contenteditable="true"
+            data-editable-id="ch2-lead"
+            data-placeholder="Write a brief intro about your mentoring team..."
+          >Mentoring wasn't a solo effort. Here are the two mentees I guided — and Riya Gupta, who stepped alongside me as Associate Mentor.</p>
+
+          <!-- SECTION A – MEET MY MENTEES -->
+          <section class="team-section" aria-label="Section A: Meet My Mentees">
+            <div class="team-section-header">
+              <span class="section-pill">Section A</span>
+              <h3 class="team-section-title">Meet My Mentees</h3>
+            </div>
+
+            <!-- LPL Meeting & Discovering Strengths -->
+            <div class="mentees-story-row">
+              <div class="torn-note torn-note--cream">
+                <span class="note-label">How I First Met Them During LPL</span>
+                <div
+                  class="editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch2-lpl-meeting"
+                  data-placeholder="Click to write about how I first met both of my mentees during LPL — what the atmosphere was like and how our first interaction went..."
+                >I first met my mentees during LPL. Click here to add my real memories of that first day and how we got introduced.</div>
+              </div>
+
+              <div class="sticky-note sticky-note--yellow tilt-right-sm">
+                <span class="pin-dot" aria-hidden="true"></span>
+                <p class="sticky-title">Discovering Their Strengths</p>
+                <div
+                  class="sticky-body editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch2-strengths-discovery"
+                  data-placeholder="Click to reflect on how, through our regular interactions, I gradually discovered what each of them was naturally good at..."
+                >Over time, just spending sessions together and talking through tasks helped me gradually notice each person's individual strengths.</div>
+              </div>
+            </div>
+
+            <!-- Two Individual Mentee Profile Cards -->
+            <div class="mentees-grid">
+              <!-- Mentee 01 -->
+              <div class="mentee-card">
+                <figure class="polaroid tilt-left-sm">
+                  <div class="washi-tape washi-tape--olive washi-center-top" aria-hidden="true"></div>
+                  <div class="polaroid-photo-slot" data-photo-id="photo-ch2-m1">
+                    <img class="polaroid-img" alt="Photograph of Mentee 01" hidden />
+                    <div class="photo-placeholder">
+                      <svg class="camera-doodle" viewBox="0 0 64 52" aria-hidden="true">
+                        <circle cx="32" cy="21" r="8" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                        <path d="M16 44 C18 33, 46 33, 48 44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                        <rect x="6" y="6" width="52" height="40" rx="3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="4 3"/>
+                      </svg>
+                      <span class="placeholder-title">Mentee 01 Photo</span>
+                      <span class="placeholder-sub">Click to upload a photograph</span>
+                    </div>
+                    <div class="photo-actions no-print">
+                      <button type="button" class="photo-btn upload-photo-btn">Add / Change Photo</button>
+                      <button type="button" class="photo-btn photo-btn--remove remove-photo-btn" hidden>Remove</button>
+                    </div>
+                  </div>
+                  <figcaption
+                    class="polaroid-caption editable-inline"
+                    contenteditable="true"
+                    data-editable-id="ch2-m1-caption"
+                    data-placeholder="Write a caption for Mentee 01..."
+                  >Mentee 01 — Click to add caption</figcaption>
+                </figure>
+
+                <div class="index-card">
+                  <div class="index-card-header">
+                    <span class="index-tag">Mentee 01</span>
+                    <h4
+                      class="buddy-name editable-inline"
+                      contenteditable="true"
+                      data-editable-id="ch2-m1-name"
+                      data-placeholder="Click to enter Mentee 01's name"
+                    ></h4>
+                  </div>
+
+                  <div class="profile-field">
+                    <label class="field-label">First Impression</label>
+                    <div
+                      class="field-value editable-block"
+                      contenteditable="true"
+                      data-editable-id="ch2-m1-impression"
+                      data-placeholder="Click to write my first impression when we met..."
+                    ></div>
+                  </div>
+
+                  <div class="profile-field">
+                    <label class="field-label">Interests</label>
+                    <div
+                      class="field-value editable-block"
+                      contenteditable="true"
+                      data-editable-id="ch2-m1-interests"
+                      data-placeholder="Click to add their interests or hobbies..."
+                    ></div>
+                  </div>
+
+                  <div class="profile-field">
+                    <label class="field-label">Personality</label>
+                    <div
+                      class="field-value editable-block"
+                      contenteditable="true"
+                      data-editable-id="ch2-m1-personality"
+                      data-placeholder="Click to describe their personality..."
+                    ></div>
+                  </div>
+
+                  <div class="profile-field">
+                    <label class="field-label">Strengths I Discovered</label>
+                    <div
+                      class="field-value editable-block"
+                      contenteditable="true"
+                      data-editable-id="ch2-m1-strengths"
+                      data-placeholder="Click to note the strengths I noticed in them..."
+                    ></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mentee 02 -->
+              <div class="mentee-card">
+                <figure class="polaroid tilt-right-sm">
+                  <div class="washi-tape washi-tape--pink washi-center-top" aria-hidden="true"></div>
+                  <div class="polaroid-photo-slot" data-photo-id="photo-ch2-m2">
+                    <img class="polaroid-img" alt="Photograph of Mentee 02" hidden />
+                    <div class="photo-placeholder">
+                      <svg class="camera-doodle" viewBox="0 0 64 52" aria-hidden="true">
+                        <circle cx="32" cy="21" r="8" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                        <path d="M16 44 C18 33, 46 33, 48 44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                        <rect x="6" y="6" width="52" height="40" rx="3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="4 3"/>
+                      </svg>
+                      <span class="placeholder-title">Mentee 02 Photo</span>
+                      <span class="placeholder-sub">Click to upload a photograph</span>
+                    </div>
+                    <div class="photo-actions no-print">
+                      <button type="button" class="photo-btn upload-photo-btn">Add / Change Photo</button>
+                      <button type="button" class="photo-btn photo-btn--remove remove-photo-btn" hidden>Remove</button>
+                    </div>
+                  </div>
+                  <figcaption
+                    class="polaroid-caption editable-inline"
+                    contenteditable="true"
+                    data-editable-id="ch2-m2-caption"
+                    data-placeholder="Write a caption for Mentee 02..."
+                  >Mentee 02 — Click to add caption</figcaption>
+                </figure>
+
+                <div class="index-card">
+                  <div class="index-card-header">
+                    <span class="index-tag">Mentee 02</span>
+                    <h4
+                      class="buddy-name editable-inline"
+                      contenteditable="true"
+                      data-editable-id="ch2-m2-name"
+                      data-placeholder="Click to enter Mentee 02's name"
+                    ></h4>
+                  </div>
+
+                  <div class="profile-field">
+                    <label class="field-label">First Impression</label>
+                    <div
+                      class="field-value editable-block"
+                      contenteditable="true"
+                      data-editable-id="ch2-m2-impression"
+                      data-placeholder="Click to write my first impression when we met..."
+                    ></div>
+                  </div>
+
+                  <div class="profile-field">
+                    <label class="field-label">Interests</label>
+                    <div
+                      class="field-value editable-block"
+                      contenteditable="true"
+                      data-editable-id="ch2-m2-interests"
+                      data-placeholder="Click to add their interests or hobbies..."
+                    ></div>
+                  </div>
+
+                  <div class="profile-field">
+                    <label class="field-label">Personality</label>
+                    <div
+                      class="field-value editable-block"
+                      contenteditable="true"
+                      data-editable-id="ch2-m2-personality"
+                      data-placeholder="Click to describe their personality..."
+                    ></div>
+                  </div>
+
+                  <div class="profile-field">
+                    <label class="field-label">Strengths I Discovered</label>
+                    <div
+                      class="field-value editable-block"
+                      contenteditable="true"
+                      data-editable-id="ch2-m2-strengths"
+                      data-placeholder="Click to note the strengths I noticed in them..."
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION B – MEET MY ASSOCIATE MENTOR: RIYA GUPTA -->
+          <section class="team-section team-section--associate" aria-label="Section B: Meet My Associate Mentor: Riya Gupta">
+            <div class="team-section-header">
+              <span class="section-pill section-pill--pink">Section B</span>
+              <h3 class="team-section-title">Meet My Associate Mentor: Riya Gupta</h3>
+            </div>
+
+            <div class="scrapbook-grid scrapbook-grid--ch2">
+              <div class="buddy-photo-column">
+                <figure class="polaroid polaroid--large tilt-left">
+                  <div class="washi-tape washi-tape--pink washi-top-left-corner" aria-hidden="true"></div>
+                  <div class="washi-tape washi-tape--olive washi-bottom-right-corner" aria-hidden="true"></div>
+                  <div class="polaroid-photo-slot" data-photo-id="photo-ch2-riya">
+                    <img class="polaroid-img" alt="Photograph of Associate Mentor Riya Gupta" hidden />
+                    <div class="photo-placeholder">
+                      <svg class="camera-doodle" viewBox="0 0 64 52" aria-hidden="true">
+                        <circle cx="32" cy="21" r="8" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                        <path d="M16 44 C18 33, 46 33, 48 44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                        <rect x="6" y="6" width="52" height="40" rx="3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="4 3"/>
+                      </svg>
+                      <span class="placeholder-title">Riya Gupta's Photo</span>
+                      <span class="placeholder-sub">Click to upload a photograph</span>
+                    </div>
+                    <div class="photo-actions no-print">
+                      <button type="button" class="photo-btn upload-photo-btn">Add / Change Photo</button>
+                      <button type="button" class="photo-btn photo-btn--remove remove-photo-btn" hidden>Remove</button>
+                    </div>
+                  </div>
+                  <figcaption
+                    class="polaroid-caption editable-inline"
+                    contenteditable="true"
+                    data-editable-id="ch2-riya-caption"
+                    data-placeholder="Write a caption for Riya's photo..."
+                  >Riya Gupta — Associate Mentor</figcaption>
+                </figure>
+
+                <div class="sticky-note sticky-note--pink tilt-right-sm">
+                  <div class="washi-tape washi-tape--yellow washi-center-top" aria-hidden="true"></div>
+                  <p class="sticky-title">A memorable experience together</p>
+                  <div
+                    class="sticky-body editable-block"
+                    contenteditable="true"
+                    data-editable-id="ch2-riya-memory"
+                    data-placeholder="Click to write about a memorable moment we shared while mentoring together..."
+                  ></div>
+                </div>
+              </div>
+
+              <div class="buddy-profile-column">
+                <div class="index-card">
+                  <div class="index-card-header">
+                    <span class="index-tag">Associate Mentor</span>
+                    <h4 class="buddy-name">Riya Gupta</h4>
+                  </div>
+
+                  <div class="profile-field">
+                    <label class="field-label">How We Already Knew Each Other (Basketball)</label>
+                    <div
+                      class="field-value editable-block"
+                      contenteditable="true"
+                      data-editable-id="ch2-riya-basketball"
+                      data-placeholder="Click to add details about knowing Riya through basketball..."
+                    >We already knew each other through basketball before this mentoring journey started, so working together didn't feel like starting from scratch with a stranger.</div>
+                  </div>
+
+                  <div class="profile-field">
+                    <label class="field-label">How Our Familiarity Helped Us Bond</label>
+                    <div
+                      class="field-value editable-block"
+                      contenteditable="true"
+                      data-editable-id="ch2-riya-bond"
+                      data-placeholder="Click to write how that familiarity helped us bond..."
+                    >Having that comfort from the court made it much easier to talk openly, share honest feedback, and settle into our roles without awkwardness.</div>
+                  </div>
+
+                  <div class="profile-field">
+                    <label class="field-label">Coordinating &amp; Supporting Each Other</label>
+                    <div
+                      class="field-value editable-block"
+                      contenteditable="true"
+                      data-editable-id="ch2-riya-coordination"
+                      data-placeholder="Click to describe how we coordinated and backed each other up..."
+                    >Throughout mentoring, we checked in with each other, divided responsibilities smoothly, and stepped in to support one another whenever things got busy.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </article>
+
+        <!-- =========================================================
+             CHAPTER 03 – THE LITTLE MOMENTS
+        ========================================================== -->
+        <article class="journal-page" id="chapter-3" data-chapter-page="3" aria-label="Chapter 3: The Little Moments">
+          <header class="page-header">
+            <div class="page-meta-left">
+              <span class="chapter-stamp">Chapter 03</span>
+              <span
+                class="page-date editable-inline"
+                contenteditable="true"
+                data-editable-id="ch3-date"
+                data-placeholder="Date range (click to edit)"
+              >Moments &amp; Memories · Click to add dates</span>
+            </div>
+            <span class="page-number">Page 03</span>
+          </header>
+
+          <h2 class="chapter-heading">The Little Moments</h2>
+          <div class="hand-underline" aria-hidden="true">
+            <svg viewBox="0 0 260 14" preserveAspectRatio="none"><path d="M2 7 Q 65 2, 135 9 T 258 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+
+          <p
+            class="diary-lead editable-block"
+            contenteditable="true"
+            data-editable-id="ch3-lead"
+            data-placeholder="Write a brief intro for this memory board..."
+          >Most of my mentoring didn't happen in big dramatic milestones. It happened in small check-ins, everyday doubts, and ordinary college moments. Here is space to keep those memories safe.</p>
+
+          <!-- Asymmetrical Polaroid Collage (4 Photos) -->
+          <div class="collage-board" aria-label="Photo collage">
+            <figure class="polaroid collage-item collage-item--1 tilt-left">
+              <div class="washi-tape washi-tape--olive washi-center-top" aria-hidden="true"></div>
+              <div class="polaroid-photo-slot" data-photo-id="photo-ch3-1">
+                <img class="polaroid-img" alt="Memory photograph 1" hidden />
+                <div class="photo-placeholder">
+                  <svg class="camera-doodle" viewBox="0 0 64 52" aria-hidden="true">
+                    <rect x="6" y="14" width="52" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                    <path d="M20 14 L24 7 H40 L44 14" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                    <circle cx="32" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                  </svg>
+                  <span class="placeholder-title">Moment 01 · Meeting</span>
+                  <span class="placeholder-sub">Click to upload photo</span>
+                </div>
+                <div class="photo-actions no-print">
+                  <button type="button" class="photo-btn upload-photo-btn">Add / Change</button>
+                  <button type="button" class="photo-btn photo-btn--remove remove-photo-btn" hidden>Remove</button>
+                </div>
+              </div>
+              <figcaption
+                class="polaroid-caption editable-inline"
+                contenteditable="true"
+                data-editable-id="ch3-cap-1"
+                data-placeholder="Add caption (e.g., where & when this was taken)..."
+              >Photo 01 — Click to add caption</figcaption>
+            </figure>
+
+            <figure class="polaroid collage-item collage-item--2 tilt-right">
+              <div class="washi-tape washi-tape--pink washi-top-right-corner" aria-hidden="true"></div>
+              <div class="polaroid-photo-slot" data-photo-id="photo-ch3-2">
+                <img class="polaroid-img" alt="Memory photograph 2" hidden />
+                <div class="photo-placeholder">
+                  <svg class="camera-doodle" viewBox="0 0 64 52" aria-hidden="true">
+                    <rect x="6" y="14" width="52" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                    <path d="M20 14 L24 7 H40 L44 14" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                    <circle cx="32" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                  </svg>
+                  <span class="placeholder-title">Moment 02 · Conversation</span>
+                  <span class="placeholder-sub">Click to upload photo</span>
+                </div>
+                <div class="photo-actions no-print">
+                  <button type="button" class="photo-btn upload-photo-btn">Add / Change</button>
+                  <button type="button" class="photo-btn photo-btn--remove remove-photo-btn" hidden>Remove</button>
+                </div>
+              </div>
+              <figcaption
+                class="polaroid-caption editable-inline"
+                contenteditable="true"
+                data-editable-id="ch3-cap-2"
+                data-placeholder="Add caption for photo 02..."
+              >Photo 02 — Click to add caption</figcaption>
+            </figure>
+
+            <figure class="polaroid collage-item collage-item--3 tilt-right-sm">
+              <div class="washi-tape washi-tape--yellow washi-top-left-corner" aria-hidden="true"></div>
+              <div class="polaroid-photo-slot" data-photo-id="photo-ch3-3">
+                <img class="polaroid-img" alt="Memory photograph 3" hidden />
+                <div class="photo-placeholder">
+                  <svg class="camera-doodle" viewBox="0 0 64 52" aria-hidden="true">
+                    <rect x="6" y="14" width="52" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                    <path d="M20 14 L24 7 H40 L44 14" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                    <circle cx="32" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                  </svg>
+                  <span class="placeholder-title">Moment 03 · Working Together</span>
+                  <span class="placeholder-sub">Click to upload photo</span>
+                </div>
+                <div class="photo-actions no-print">
+                  <button type="button" class="photo-btn upload-photo-btn">Add / Change</button>
+                  <button type="button" class="photo-btn photo-btn--remove remove-photo-btn" hidden>Remove</button>
+                </div>
+              </div>
+              <figcaption
+                class="polaroid-caption editable-inline"
+                contenteditable="true"
+                data-editable-id="ch3-cap-3"
+                data-placeholder="Add caption for photo 03..."
+              >Photo 03 — Click to add caption</figcaption>
+            </figure>
+
+            <figure class="polaroid collage-item collage-item--4 tilt-left-sm">
+              <div class="washi-tape washi-tape--olive washi-bottom-right-corner" aria-hidden="true"></div>
+              <div class="polaroid-photo-slot" data-photo-id="photo-ch3-4">
+                <img class="polaroid-img" alt="Memory photograph 4" hidden />
+                <div class="photo-placeholder">
+                  <svg class="camera-doodle" viewBox="0 0 64 52" aria-hidden="true">
+                    <rect x="6" y="14" width="52" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                    <path d="M20 14 L24 7 H40 L44 14" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                    <circle cx="32" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                  </svg>
+                  <span class="placeholder-title">Moment 04 · Small Win</span>
+                  <span class="placeholder-sub">Click to upload photo</span>
+                </div>
+                <div class="photo-actions no-print">
+                  <button type="button" class="photo-btn upload-photo-btn">Add / Change</button>
+                  <button type="button" class="photo-btn photo-btn--remove remove-photo-btn" hidden>Remove</button>
+                </div>
+              </div>
+              <figcaption
+                class="polaroid-caption editable-inline"
+                contenteditable="true"
+                data-editable-id="ch3-cap-4"
+                data-placeholder="Add caption for photo 04..."
+              >Photo 04 — Click to add caption</figcaption>
+            </figure>
+          </div>
+
+          <!-- Editable Memory Scraps -->
+          <div class="memory-scraps-grid">
+            <div class="torn-note torn-note--cream">
+              <span class="note-label">01 · Meeting Memories</span>
+              <div
+                class="editable-block"
+                contenteditable="true"
+                data-editable-id="ch3-meetings"
+                data-placeholder="Click to record real catch-ups or meetings we had — where we met, what we worked on, or how often we checked in..."
+              ></div>
+            </div>
+
+            <div class="torn-note torn-note--pink">
+              <span class="note-label">02 · Conversations &amp; Interactions</span>
+              <div
+                class="editable-block"
+                contenteditable="true"
+                data-editable-id="ch3-conversations"
+                data-placeholder="Click to note down genuine conversations I remember — questions my buddy asked, shared laughs, or honest talks..."
+              ></div>
+            </div>
+
+            <div class="torn-note torn-note--olive">
+              <span class="note-label">03 · Guidance &amp; Support</span>
+              <div
+                class="editable-block"
+                contenteditable="true"
+                data-editable-id="ch3-guidance"
+                data-placeholder="Click to write about moments where I helped my buddy navigate a doubt, assignment, or college situation..."
+              ></div>
+            </div>
+
+            <div class="torn-note torn-note--yellow">
+              <span class="note-label">04 · Small Achievements &amp; Memorable Moments</span>
+              <div
+                class="editable-block"
+                contenteditable="true"
+                data-editable-id="ch3-achievements"
+                data-placeholder="Click to capture small wins — the moments where something clicked or I saw my buddy's confidence grow..."
+              ></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- =========================================================
+             CHAPTER 04 – WHAT I LEARNED AS A MENTOR
+        ========================================================== -->
+        <article class="journal-page" id="chapter-4" data-chapter-page="4" aria-label="Chapter 4: What I Learned as a Mentor">
+          <header class="page-header">
+            <div class="page-meta-left">
+              <span class="chapter-stamp">Chapter 04</span>
+              <span
+                class="page-date editable-inline"
+                contenteditable="true"
+                data-editable-id="ch4-date"
+                data-placeholder="Date (click to edit)"
+              >Reflections · Click to add date</span>
+            </div>
+            <span class="page-number">Page 04</span>
+          </header>
+
+          <h2 class="chapter-heading">What I Learned as a Mentor</h2>
+          <div class="hand-underline" aria-hidden="true">
+            <svg viewBox="0 0 260 14" preserveAspectRatio="none"><path d="M2 9 Q 75 4, 150 9 T 258 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+
+          <p
+            class="diary-lead editable-block"
+            contenteditable="true"
+            data-editable-id="ch4-lead"
+            data-placeholder="Write my opening thought for Chapter 4..."
+          >I went into this thinking a mentor's job was mainly to give advice. Instead, these six lessons kept coming back to me. Each space below is open for my real observations.</p>
+
+          <div class="reflections-list">
+            <section class="reflection-entry reflection-entry--left">
+              <div class="entry-marker">Lesson 01</div>
+              <h3 class="reflection-title">Learning to listen instead of immediately giving solutions</h3>
+              <div
+                class="reflection-body editable-block"
+                contenteditable="true"
+                data-editable-id="ch4-lesson-1"
+                data-placeholder="Click to write my reflection: When did I notice myself wanting to jump straight to fixing something, and what changed when I paused to listen first?"
+              ></div>
+            </section>
+
+            <section class="reflection-entry reflection-entry--right">
+              <div class="entry-marker">Lesson 02</div>
+              <h3 class="reflection-title">Understanding that everyone has a different learning pace</h3>
+              <div
+                class="reflection-body editable-block"
+                contenteditable="true"
+                data-editable-id="ch4-lesson-2"
+                data-placeholder="Click to write my reflection: How did mentoring remind me that what feels obvious to me might take time or a different explanation for someone else?"
+              ></div>
+            </section>
+
+            <section class="reflection-entry reflection-entry--left">
+              <div class="entry-marker">Lesson 03</div>
+              <h3 class="reflection-title">Becoming more patient and approachable</h3>
+              <div
+                class="reflection-body editable-block"
+                contenteditable="true"
+                data-editable-id="ch4-lesson-3"
+                data-placeholder="Click to write my reflection: What did I learn about keeping the space comfortable enough that my buddy felt okay asking simple or repeated questions?"
+              ></div>
+            </section>
+
+            <section class="reflection-entry reflection-entry--right">
+              <div class="entry-marker">Lesson 04</div>
+              <h3 class="reflection-title">Communicating more clearly</h3>
+              <div
+                class="reflection-body editable-block"
+                contenteditable="true"
+                data-editable-id="ch4-lesson-4"
+                data-placeholder="Click to write my reflection: How did explaining things to my buddy show me where my own explanations were rushed or unclear?"
+              ></div>
+            </section>
+
+            <section class="reflection-entry reflection-entry--left">
+              <div class="entry-marker">Lesson 05</div>
+              <h3 class="reflection-title">Learning to guide without controlling</h3>
+              <div
+                class="reflection-body editable-block"
+                contenteditable="true"
+                data-editable-id="ch4-lesson-5"
+                data-placeholder="Click to write my reflection: How do I share suggestions while still letting my buddy make their own choices and figure things out themselves?"
+              ></div>
+            </section>
+
+            <section class="reflection-entry reflection-entry--right">
+              <div class="entry-marker">Lesson 06</div>
+              <h3 class="reflection-title">Understanding the responsibility that comes with mentoring</h3>
+              <div
+                class="reflection-body editable-block"
+                contenteditable="true"
+                data-editable-id="ch4-lesson-6"
+                data-placeholder="Click to write my reflection: What made me realise that my words, tone, and consistency actually carry weight for someone looking up to me?"
+              ></div>
+            </section>
+          </div>
+
+          <!-- Margin Sticky Note -->
+          <div class="sticky-note sticky-note--olive sticky-wide">
+            <span class="pin-dot" aria-hidden="true"></span>
+            <p class="sticky-title">Margin thought:</p>
+            <div
+              class="sticky-body editable-block"
+              contenteditable="true"
+              data-editable-id="ch4-sticky"
+              data-placeholder="Add one honest takeaway from all six lessons..."
+            ></div>
+          </div>
+        </article>
+
+        <!-- =========================================================
+             CHAPTER 05 – HOW MENTORING CHANGED ME
+        ========================================================== -->
+        <article class="journal-page" id="chapter-5" data-chapter-page="5" aria-label="Chapter 5: How Mentoring Changed Me">
+          <header class="page-header">
+            <div class="page-meta-left">
+              <span class="chapter-stamp">Chapter 05</span>
+              <span
+                class="page-date editable-inline"
+                contenteditable="true"
+                data-editable-id="ch5-date"
+                data-placeholder="Date (click to edit)"
+              >Then &amp; Now · Click to add date</span>
+            </div>
+            <span class="page-number">Page 05</span>
+          </header>
+
+          <h2 class="chapter-heading">How Mentoring Changed Me</h2>
+          <div class="hand-underline" aria-hidden="true">
+            <svg viewBox="0 0 260 14" preserveAspectRatio="none"><path d="M2 7 Q 65 12, 130 6 T 258 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+
+          <p
+            class="diary-lead editable-block"
+            contenteditable="true"
+            data-editable-id="ch5-lead"
+            data-placeholder="Write a brief intro about looking back at before vs after..."
+          >Putting both sides on one spread — what I assumed before starting, and what I actually noticed in myself afterward.</p>
+
+          <!-- Open Diary Before-and-After Spread -->
+          <div class="before-after-spread">
+            <!-- Left Side: Before Mentoring -->
+            <section class="spread-column spread-column--before">
+              <div class="washi-tape washi-tape--yellow washi-center-top" aria-hidden="true"></div>
+              <div class="spread-heading-wrap">
+                <span class="spread-badge">Left Page</span>
+                <h3 class="spread-title">Before Mentoring</h3>
+              </div>
+
+              <div class="spread-prompt">
+                <h4>My expectations about being a mentor</h4>
+                <div
+                  class="editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch5-before-expectations"
+                  data-placeholder="Click to write what I expected at the beginning — did it seem simple, intimidating, formal, or just an extra task?"
+                ></div>
+              </div>
+
+              <div class="spread-prompt">
+                <h4>What I thought mentoring would involve</h4>
+                <div
+                  class="editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch5-before-involved"
+                  data-placeholder="Click to write what I thought a Buddy Mentor mostly did — answering academic questions, sharing notes, giving quick tips, etc."
+                ></div>
+              </div>
+            </section>
+
+            <!-- Center Spine Divider -->
+            <div class="spread-spine" aria-hidden="true">
+              <span class="spine-arrow">→</span>
+            </div>
+
+            <!-- Right Side: After Experiencing Mentoring -->
+            <section class="spread-column spread-column--after">
+              <div class="washi-tape washi-tape--pink washi-center-top" aria-hidden="true"></div>
+              <div class="spread-heading-wrap">
+                <span class="spread-badge spread-badge--olive">Right Page</span>
+                <h3 class="spread-title">After Experiencing Mentoring</h3>
+              </div>
+
+              <div class="spread-prompt">
+                <h4>How my perspective changed</h4>
+                <div
+                  class="editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch5-after-perspective"
+                  data-placeholder="Click to write honestly about how my view of mentoring shifted once I actually spent time in the role..."
+                ></div>
+              </div>
+
+              <div class="spread-prompt">
+                <h4>How I started looking at responsibility differently</h4>
+                <div
+                  class="editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch5-after-responsibility"
+                  data-placeholder="Click to write what responsibility meant to me here compared to just handling my own work..."
+                ></div>
+              </div>
+
+              <div class="spread-prompt">
+                <h4>What I discovered about my communication and leadership</h4>
+                <div
+                  class="editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch5-after-communication"
+                  data-placeholder="Click to note real things I noticed about how I talk, explain, listen, or lead — strengths as well as awkward moments..."
+                ></div>
+              </div>
+
+              <div class="spread-prompt">
+                <h4>What I want to improve in myself</h4>
+                <div
+                  class="editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch5-after-improve"
+                  data-placeholder="Click to write what habits or qualities I still want to work on moving forward..."
+                ></div>
+              </div>
+            </section>
+          </div>
+        </article>
+
+        <!-- =========================================================
+             CHAPTER 06 – BEYOND MENTORING: CHALLENGES, BONDS & GROWTH
+        ========================================================== -->
+        <article class="journal-page" id="chapter-6" data-chapter-page="6" aria-label="Chapter 6: Beyond Mentoring: Challenges, Bonds &amp; Growth">
+          <header class="page-header">
+            <div class="page-meta-left">
+              <span class="chapter-stamp">Chapter 06</span>
+              <span
+                class="page-date editable-inline"
+                contenteditable="true"
+                data-editable-id="ch6-date"
+                data-placeholder="Date (click to edit)"
+              >Closing Reflections · Click to add date</span>
+            </div>
+            <span class="page-number">Page 06</span>
+          </header>
+
+          <h2 class="chapter-heading">Beyond Mentoring: Challenges, Bonds &amp; Growth</h2>
+          <div class="hand-underline" aria-hidden="true">
+            <svg viewBox="0 0 260 14" preserveAspectRatio="none"><path d="M2 8 Q 70 3, 140 8 T 258 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+
+          <!-- A & B: The Toughest Challenge & Finding a Solution -->
+          <div class="ch6-story-grid">
+            <section class="torn-note torn-note--pink">
+              <span class="note-label">A · The Toughest Challenge</span>
+              <div
+                class="editable-block"
+                contenteditable="true"
+                data-editable-id="ch6-challenge"
+                data-placeholder="Click to add more details about how this situation unfolded..."
+              >One of the most difficult situations I faced as a Buddy Mentor was when two members left the team. Suddenly, my remaining mentees became demotivated and worried about how they would manage the additional responsibilities on their own.</div>
+            </section>
+
+            <section class="torn-note torn-note--olive">
+              <span class="note-label">B · Finding a Solution</span>
+              <div
+                class="editable-block"
+                contenteditable="true"
+                data-editable-id="ch6-solution"
+                data-placeholder="Click to describe how we worked through redistributing tasks..."
+              >Instead of letting the pressure build up, I sat down with the remaining mentees and helped redistribute the roles and responsibilities fairly among everyone so the workload could actually be managed without overwhelming anyone.</div>
+            </section>
+          </div>
+
+          <!-- C. More Than Just a Mentor -->
+          <section class="ch6-bond-section">
+            <div class="sticky-note sticky-note--yellow">
+              <span class="pin-dot" aria-hidden="true"></span>
+              <p class="sticky-title">C · More Than Just a Mentor</p>
+              <div
+                class="sticky-body editable-block"
+                contenteditable="true"
+                data-editable-id="ch6-bond"
+                data-placeholder="Click to write about building a friendship with your mentees..."
+              >I tried to become a friend to my mentees rather than maintaining only a formal mentor-mentee relationship. I wanted them to feel comfortable sharing their problems, expressing their concerns, and approaching me without hesitation whenever they needed help.</div>
+            </div>
+
+            <blockquote class="ch6-quote-callout">
+              <p>“I didn't just want to be someone who guided them. I wanted to be someone they could count on.”</p>
+            </blockquote>
+          </section>
+
+          <!-- D. What This Journey Taught Me -->
+          <section class="ch6-taught-section" aria-label="What This Journey Taught Me">
+            <div class="team-section-header">
+              <span class="section-pill">Section D</span>
+              <h3 class="team-section-title">What This Journey Taught Me</h3>
+            </div>
+
+            <div class="ch6-lessons-grid">
+              <div class="torn-note torn-note--cream">
+                <span class="note-label">Leadership</span>
+                <div
+                  class="editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch6-taught-leadership"
+                  data-placeholder="Click to reflect on what leadership meant during tough moments..."
+                ></div>
+              </div>
+
+              <div class="torn-note torn-note--pink">
+                <span class="note-label">Empathy</span>
+                <div
+                  class="editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch6-taught-empathy"
+                  data-placeholder="Click to reflect on understanding what my mentees were feeling..."
+                ></div>
+              </div>
+
+              <div class="torn-note torn-note--olive">
+                <span class="note-label">Problem-solving</span>
+                <div
+                  class="editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch6-taught-problem-solving"
+                  data-placeholder="Click to reflect on stepping back to find practical ways forward..."
+                ></div>
+              </div>
+
+              <div class="torn-note torn-note--yellow">
+                <span class="note-label">Team coordination</span>
+                <div
+                  class="editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch6-taught-coordination"
+                  data-placeholder="Click to reflect on keeping everyone aligned and balanced..."
+                ></div>
+              </div>
+
+              <div class="torn-note torn-note--cream">
+                <span class="note-label">Building trust</span>
+                <div
+                  class="editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch6-taught-trust"
+                  data-placeholder="Click to reflect on earning trust through consistency..."
+                ></div>
+              </div>
+
+              <div class="torn-note torn-note--olive">
+                <span class="note-label">Being approachable</span>
+                <div
+                  class="editable-block"
+                  contenteditable="true"
+                  data-editable-id="ch6-taught-approachable"
+                  data-placeholder="Click to reflect on making it easy for others to reach out..."
+                ></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- E. A Final Note -->
+          <div class="team-section-header">
+            <span class="section-pill section-pill--pink">Section E</span>
+            <h3 class="team-section-title">A Final Note</h3>
+          </div>
+
+          <div class="letter-layout">
+            <!-- Stationery Letter Sheet -->
+            <section class="letter-sheet">
+              <div class="paperclip" aria-hidden="true">
+                <svg viewBox="0 0 36 80">
+                  <path d="M12 22 V62 C12 72, 26 72, 26 62 V14 C26 6, 10 6, 10 14 V54 C10 60, 20 60, 20 54 V22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+              </div>
+
+              <p
+                class="letter-salutation editable-inline"
+                contenteditable="true"
+                data-editable-id="ch6-salutation"
+                data-placeholder="Dear Mentees and Riya,"
+              >Dear Mentees and Riya,</p>
+
+              <div
+                class="letter-body editable-block"
+                contenteditable="true"
+                data-editable-id="ch6-letter-p1"
+                data-placeholder="Write my opening note to the team and Riya..."
+              >Before this journal wraps up, I wanted to leave a proper note here for all of you. Thank you to my mentees for trusting me, staying steady even when things got tough, and letting me be more than just a formal mentor to you.</div>
+
+              <div
+                class="letter-body editable-block"
+                contenteditable="true"
+                data-editable-id="ch6-letter-p2"
+                data-placeholder="Write a note to Riya and about what I learned..."
+              >And thank you, Riya, for being right there alongside me as Associate Mentor — coordinating with me, supporting the team, and making this whole experience feel lighter and more genuine.</div>
+
+              <div
+                class="letter-body editable-block"
+                contenteditable="true"
+                data-editable-id="ch6-letter-p3"
+                data-placeholder="Add any personal closing wish..."
+              >I hope each of you keeps learning, backing yourself, and growing at your own pace. I'm genuinely glad we shared this chapter together.</div>
+
+              <div class="letter-signoff-wrap">
+                <p
+                  class="letter-signoff editable-inline"
+                  contenteditable="true"
+                  data-editable-id="ch6-signoff"
+                  data-placeholder="With gratitude,"
+                >With gratitude,</p>
+                <p
+                  class="letter-signature editable-inline"
+                  contenteditable="true"
+                  data-editable-id="ch6-signature"
+                  data-placeholder="Tanish Gupta"
+                >Tanish Gupta</p>
+                <p
+                  class="letter-role editable-inline"
+                  contenteditable="true"
+                  data-editable-id="ch6-role"
+                  data-placeholder="Buddy Mentor"
+                >Buddy Mentor</p>
+              </div>
+            </section>
+
+            <!-- Optional Keepsake Photo -->
+            <aside class="letter-aside">
+              <figure class="polaroid tilt-right">
+                <div class="washi-tape washi-tape--olive washi-center-top" aria-hidden="true"></div>
+                <div class="polaroid-photo-slot" data-photo-id="photo-ch6">
+                  <img class="polaroid-img" alt="Closing keepsake photograph" hidden />
+                  <div class="photo-placeholder">
+                    <svg class="camera-doodle" viewBox="0 0 64 52" aria-hidden="true">
+                      <rect x="6" y="14" width="52" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                      <path d="M20 14 L24 7 H40 L44 14" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                      <circle cx="32" cy="30" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                    </svg>
+                    <span class="placeholder-title">Team Keepsake Photo</span>
+                    <span class="placeholder-sub">Optional — click to upload</span>
+                  </div>
+                  <div class="photo-actions no-print">
+                    <button type="button" class="photo-btn upload-photo-btn">Add / Change Photo</button>
+                    <button type="button" class="photo-btn photo-btn--remove remove-photo-btn" hidden>Remove</button>
+                  </div>
+                </div>
+                <figcaption
+                  class="polaroid-caption editable-inline"
+                  contenteditable="true"
+                  data-editable-id="ch6-caption"
+                  data-placeholder="Write a caption..."
+                >One for the diary.</figcaption>
+              </figure>
+            </aside>
+          </div>
+
+          <!-- Required Closing Thought -->
+          <blockquote class="closing-thought">
+            <span class="closing-mark" aria-hidden="true">“</span>
+            <p>
+              Maybe I started this journey thinking I would be the one showing the way. Somewhere along the way, I realised that I was learning to grow too.
+            </p>
+          </blockquote>
+        </article>
+
+        <!-- Chapter Footer Navigation (Previous / Next) -->
+        <footer class="page-nav-footer no-print" aria-label="Chapter Navigation">
+          <button type="button" class="nav-page-btn" id="prevChapterBtn">
+            <span aria-hidden="true">←</span> Previous Chapter
+          </button>
+          <span class="footer-page-status" id="footerPageStatus">Chapter 1 of 6</span>
+          <button type="button" class="nav-page-btn nav-page-btn--next" id="nextChapterBtn">
+            Next Chapter <span aria-hidden="true">→</span>
+          </button>
+        </footer>
+      </div>
+    </main>
+
+    <!-- Hidden shared file input for photo uploads -->
+    <input type="file" id="photoFileInput" accept="image/*" hidden />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
