@@ -29,6 +29,9 @@
           <span class="save-text">Ready — click any text or photo to edit</span>
         </div>
 
+        <button type="button" class="tool-btn" id="saveChangesBtn" title="Save all diary text and confirm saved photos">
+          Save Changes
+        </button>
         <button type="button" class="tool-btn" id="toggleEditHintBtn" title="Highlight all editable spaces">
           Highlight Editable
         </button>
@@ -235,7 +238,7 @@
             contenteditable="true"
             data-editable-id="ch2-lead"
             data-placeholder="Write a brief intro about your mentoring team..."
-          >Mentoring wasn't a solo effort. Here are the two mentees I guided — and Riya Gupta, who stepped alongside me as Associate Mentor.</p>
+          >This part of my journey is about the mentees I got to know, the strengths I gradually discovered, and the memories we built together.</p>
 
           <!-- SECTION A – MEET MY MENTEES -->
           <section class="team-section" aria-label="Section A: Meet My Mentees">
@@ -244,192 +247,42 @@
               <h3 class="team-section-title">Meet My Mentees</h3>
             </div>
 
-            <!-- LPL Meeting & Discovering Strengths -->
-            <div class="mentees-story-row">
-              <div class="torn-note torn-note--cream">
-                <span class="note-label">How I First Met Them During LPL</span>
+            <!-- One shared team photograph and one combined mentee reflection -->
+            <div class="mentees-team-feature">
+              <figure class="polaroid polaroid--large mentees-team-polaroid tilt-left-sm">
+                <div class="washi-tape washi-tape--olive washi-center-top" aria-hidden="true"></div>
+                <div class="polaroid-photo-slot" data-photo-id="photo-ch2-team">
+                  <img class="polaroid-img" alt="Photograph of the mentoring team" hidden />
+                  <div class="photo-placeholder">
+                    <svg class="camera-doodle" viewBox="0 0 64 52" aria-hidden="true">
+                      <circle cx="32" cy="21" r="8" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                      <path d="M16 44 C18 33, 46 33, 48 44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                      <rect x="6" y="6" width="52" height="40" rx="3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="4 3"/>
+                    </svg>
+                    <span class="placeholder-title">Our Mentoring Team</span>
+                    <span class="placeholder-sub">Click to upload one team photograph</span>
+                  </div>
+                  <div class="photo-actions no-print">
+                    <button type="button" class="photo-btn upload-photo-btn">Add / Change Photo</button>
+                    <button type="button" class="photo-btn photo-btn--remove remove-photo-btn" hidden>Remove</button>
+                  </div>
+                </div>
+                <figcaption
+                  class="polaroid-caption editable-inline"
+                  contenteditable="true"
+                  data-editable-id="ch2-team-caption"
+                  data-placeholder="Write a caption for the team photograph..."
+                >The people who made this journey memorable</figcaption>
+              </figure>
+
+              <div class="mentees-team-reflection">
+                <span class="note-label">Getting to Know My Mentees</span>
                 <div
                   class="editable-block"
                   contenteditable="true"
-                  data-editable-id="ch2-lpl-meeting"
-                  data-placeholder="Click to write about how I first met both of my mentees during LPL — what the atmosphere was like and how our first interaction went..."
-                >I first met my mentees during LPL. Click here to add my real memories of that first day and how we got introduced.</div>
-              </div>
-
-              <div class="sticky-note sticky-note--yellow tilt-right-sm">
-                <span class="pin-dot" aria-hidden="true"></span>
-                <p class="sticky-title">Discovering Their Strengths</p>
-                <div
-                  class="sticky-body editable-block"
-                  contenteditable="true"
-                  data-editable-id="ch2-strengths-discovery"
-                  data-placeholder="Click to reflect on how, through our regular interactions, I gradually discovered what each of them was naturally good at..."
-                >Over time, just spending sessions together and talking through tasks helped me gradually notice each person's individual strengths.</div>
-              </div>
-            </div>
-
-            <!-- Two Individual Mentee Profile Cards -->
-            <div class="mentees-grid">
-              <!-- Mentee 01 -->
-              <div class="mentee-card">
-                <figure class="polaroid tilt-left-sm">
-                  <div class="washi-tape washi-tape--olive washi-center-top" aria-hidden="true"></div>
-                  <div class="polaroid-photo-slot" data-photo-id="photo-ch2-m1">
-                    <img class="polaroid-img" alt="Photograph of Mentee 01" hidden />
-                    <div class="photo-placeholder">
-                      <svg class="camera-doodle" viewBox="0 0 64 52" aria-hidden="true">
-                        <circle cx="32" cy="21" r="8" fill="none" stroke="currentColor" stroke-width="2.2"/>
-                        <path d="M16 44 C18 33, 46 33, 48 44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-                        <rect x="6" y="6" width="52" height="40" rx="3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="4 3"/>
-                      </svg>
-                      <span class="placeholder-title">Mentee 01 Photo</span>
-                      <span class="placeholder-sub">Click to upload a photograph</span>
-                    </div>
-                    <div class="photo-actions no-print">
-                      <button type="button" class="photo-btn upload-photo-btn">Add / Change Photo</button>
-                      <button type="button" class="photo-btn photo-btn--remove remove-photo-btn" hidden>Remove</button>
-                    </div>
-                  </div>
-                  <figcaption
-                    class="polaroid-caption editable-inline"
-                    contenteditable="true"
-                    data-editable-id="ch2-m1-caption"
-                    data-placeholder="Write a caption for Mentee 01..."
-                  >Mentee 01 — Click to add caption</figcaption>
-                </figure>
-
-                <div class="index-card">
-                  <div class="index-card-header">
-                    <span class="index-tag">Mentee 01</span>
-                    <h4
-                      class="buddy-name editable-inline"
-                      contenteditable="true"
-                      data-editable-id="ch2-m1-name"
-                      data-placeholder="Click to enter Mentee 01's name"
-                    ></h4>
-                  </div>
-
-                  <div class="profile-field">
-                    <label class="field-label">First Impression</label>
-                    <div
-                      class="field-value editable-block"
-                      contenteditable="true"
-                      data-editable-id="ch2-m1-impression"
-                      data-placeholder="Click to write my first impression when we met..."
-                    ></div>
-                  </div>
-
-                  <div class="profile-field">
-                    <label class="field-label">Interests</label>
-                    <div
-                      class="field-value editable-block"
-                      contenteditable="true"
-                      data-editable-id="ch2-m1-interests"
-                      data-placeholder="Click to add their interests or hobbies..."
-                    ></div>
-                  </div>
-
-                  <div class="profile-field">
-                    <label class="field-label">Personality</label>
-                    <div
-                      class="field-value editable-block"
-                      contenteditable="true"
-                      data-editable-id="ch2-m1-personality"
-                      data-placeholder="Click to describe their personality..."
-                    ></div>
-                  </div>
-
-                  <div class="profile-field">
-                    <label class="field-label">Strengths I Discovered</label>
-                    <div
-                      class="field-value editable-block"
-                      contenteditable="true"
-                      data-editable-id="ch2-m1-strengths"
-                      data-placeholder="Click to note the strengths I noticed in them..."
-                    ></div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Mentee 02 -->
-              <div class="mentee-card">
-                <figure class="polaroid tilt-right-sm">
-                  <div class="washi-tape washi-tape--pink washi-center-top" aria-hidden="true"></div>
-                  <div class="polaroid-photo-slot" data-photo-id="photo-ch2-m2">
-                    <img class="polaroid-img" alt="Photograph of Mentee 02" hidden />
-                    <div class="photo-placeholder">
-                      <svg class="camera-doodle" viewBox="0 0 64 52" aria-hidden="true">
-                        <circle cx="32" cy="21" r="8" fill="none" stroke="currentColor" stroke-width="2.2"/>
-                        <path d="M16 44 C18 33, 46 33, 48 44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-                        <rect x="6" y="6" width="52" height="40" rx="3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="4 3"/>
-                      </svg>
-                      <span class="placeholder-title">Mentee 02 Photo</span>
-                      <span class="placeholder-sub">Click to upload a photograph</span>
-                    </div>
-                    <div class="photo-actions no-print">
-                      <button type="button" class="photo-btn upload-photo-btn">Add / Change Photo</button>
-                      <button type="button" class="photo-btn photo-btn--remove remove-photo-btn" hidden>Remove</button>
-                    </div>
-                  </div>
-                  <figcaption
-                    class="polaroid-caption editable-inline"
-                    contenteditable="true"
-                    data-editable-id="ch2-m2-caption"
-                    data-placeholder="Write a caption for Mentee 02..."
-                  >Mentee 02 — Click to add caption</figcaption>
-                </figure>
-
-                <div class="index-card">
-                  <div class="index-card-header">
-                    <span class="index-tag">Mentee 02</span>
-                    <h4
-                      class="buddy-name editable-inline"
-                      contenteditable="true"
-                      data-editable-id="ch2-m2-name"
-                      data-placeholder="Click to enter Mentee 02's name"
-                    ></h4>
-                  </div>
-
-                  <div class="profile-field">
-                    <label class="field-label">First Impression</label>
-                    <div
-                      class="field-value editable-block"
-                      contenteditable="true"
-                      data-editable-id="ch2-m2-impression"
-                      data-placeholder="Click to write my first impression when we met..."
-                    ></div>
-                  </div>
-
-                  <div class="profile-field">
-                    <label class="field-label">Interests</label>
-                    <div
-                      class="field-value editable-block"
-                      contenteditable="true"
-                      data-editable-id="ch2-m2-interests"
-                      data-placeholder="Click to add their interests or hobbies..."
-                    ></div>
-                  </div>
-
-                  <div class="profile-field">
-                    <label class="field-label">Personality</label>
-                    <div
-                      class="field-value editable-block"
-                      contenteditable="true"
-                      data-editable-id="ch2-m2-personality"
-                      data-placeholder="Click to describe their personality..."
-                    ></div>
-                  </div>
-
-                  <div class="profile-field">
-                    <label class="field-label">Strengths I Discovered</label>
-                    <div
-                      class="field-value editable-block"
-                      contenteditable="true"
-                      data-editable-id="ch2-m2-strengths"
-                      data-placeholder="Click to note the strengths I noticed in them..."
-                    ></div>
-                  </div>
-                </div>
+                  data-editable-id="ch2-mentees-story"
+                  data-placeholder="Write one paragraph about meeting your mentees during LPL, getting to know them, their personalities and interests, discovering their individual strengths, and the bond you built as a team..."
+                >I first met my mentees during LPL. As we spent more time together, I gradually got to know their personalities, interests and the different strengths each of them brought to the group. Through our conversations, shared activities and mentoring sessions, I began to understand what made each person unique. What started as a new mentoring connection slowly grew into a familiar and comfortable team, with little moments and experiences that made the journey meaningful.</div>
               </div>
             </div>
           </section>

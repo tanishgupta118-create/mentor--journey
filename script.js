@@ -26,6 +26,7 @@
 
   const saveStatus = document.getElementById('saveStatus');
   const saveText = saveStatus ? saveStatus.querySelector('.save-text') : null;
+  const saveChangesBtn = document.getElementById('saveChangesBtn');
   const toggleEditHintBtn = document.getElementById('toggleEditHintBtn');
   const printJournalBtn = document.getElementById('printJournalBtn');
   const resetDiaryBtn = document.getElementById('resetDiaryBtn');
@@ -441,6 +442,17 @@
      ======================================================================== */
 
   function initToolbar() {
+    // Manual Save Changes button. Text is saved here; photos are persisted
+    // immediately when selected, replaced, or removed.
+    if (saveChangesBtn) {
+      saveChangesBtn.addEventListener('click', () => {
+        window.clearTimeout(saveTimer);
+        saveAllTexts();
+        const savedAt = new Date().toLocaleString();
+        updateSaveStatus('All your changes have been saved! · Last saved: ' + savedAt, false);
+      });
+    }
+
     // Highlight Editable toggle
     if (toggleEditHintBtn) {
       let showHints = false;

@@ -1645,3 +1645,51 @@ body.show-edit-hints [contenteditable="true"] {
     page-break-inside: avoid;
   }
 }
+
+/* Chapter 02: single team photograph and combined mentee paragraph */
+.mentees-team-feature {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.9fr) minmax(0, 1.1fr);
+  gap: 30px;
+  align-items: center;
+  max-width: 980px;
+  margin: 8px auto 30px;
+}
+.mentees-team-polaroid {
+  width: 100%;
+  max-width: 470px;
+  margin: 0 auto;
+}
+.mentees-team-polaroid .polaroid-photo-slot {
+  min-height: 290px;
+  aspect-ratio: 4 / 3;
+}
+.mentees-team-reflection {
+  padding: 24px 26px;
+  background: var(--paper-cream);
+  border: 1px solid var(--paper-border);
+  box-shadow: 0 4px 12px rgba(56, 42, 32, 0.07);
+  font-family: var(--font-body);
+  font-size: 1.04rem;
+  line-height: 1.8;
+  color: var(--ink-dark);
+}
+.mentees-team-reflection .note-label {
+  display: block;
+  margin-bottom: 12px;
+}
+.mentees-team-reflection [contenteditable="true"] {
+  min-height: 9em;
+}
+@media (max-width: 760px) {
+  .mentees-team-feature { grid-template-columns: 1fr; gap: 22px; }
+  .mentees-team-polaroid { max-width: 100%; }
+}
+@media print {
+  .mentees-team-feature,
+  .mentees-team-polaroid,
+  .mentees-team-reflection {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
